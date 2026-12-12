@@ -29,7 +29,7 @@ driftbench = "driftbench.cli:main"
 flatmeter = "flatmeter.cli:main"
 
 [project.urls]
-Repository = "https://github.com/Neuroca-Inc/driftbench"
+Repository = "https://github.com/Neuroca-Inc/Driftbench"
 
 [tool.setuptools.packages.find]
 where = ["src"]

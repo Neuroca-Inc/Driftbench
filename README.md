@@ -1,6 +1,6 @@
-# DriftBench
+# Driftbench
 
-DriftBench holds an agent to the canon and reads how far its work moves. It joins two instruments into one vector.
+Driftbench holds an agent to the canon and reads how far its work moves. It joins two instruments into one vector.
 
 - **The gates give direction.** They catch the work pushing against what the project is: a canon section removed, a sealed file rewritten, an invariant suite failing.
 - **flatmeter gives magnitude.** It reads a research package's own lineage and reports whether the work advances or circles.
@@ -59,7 +59,7 @@ driftbench decay --lineage "Run 0"                 # half-life over package dept
 driftbench decay --lineage mirum --axis lines_changed
 ```
 
-The fit is an exponential in log space with r², ported from DriftBench 0.3.0 together with its ground-truth test: a planted decay rate is recovered within 15% at r² above 0.98.
+The fit is an exponential in log space with r², ported from Driftbench 0.3.0 together with its ground-truth test: a planted decay rate is recovered within 15% at r² above 0.98.
 
 ## Two faces
 
@@ -75,7 +75,7 @@ A held-out value shown to the worker stops being held out, and a trajectory read
 ## Install
 
 ```bash
-pip install git+https://github.com/Neuroca-Inc/driftbench
+pip install git+https://github.com/Neuroca-Inc/Driftbench
 ```
 
 Python 3.10 or newer. The standard library is the only dependency. The install provides two commands: `driftbench` and `flatmeter`.
@@ -155,7 +155,7 @@ driftbench gate --only canon,syntax      # a subset
 driftbench gate --json                   # blocks as JSON
 ```
 
-Each block carries the gate, the error, the file, the line, a fix and a confidence. That is the original DriftBench error shape, with the gate and file added. Each run lands in the gate log.
+Each block carries the gate, the error, the file, the line, a fix and a confidence. That is the original Driftbench error shape, with the gate and file added. Each run lands in the gate log.
 
 In a git repository the syntax gate parses the changed files. Outside one, it parses every file its globs match.
 
@@ -188,7 +188,7 @@ Direction and magnitude arrive as signals. The auditor reads them and writes the
 
 ## Lineage
 
-DriftBench 0.3.0 measured constraint decay in chat middleware: a validator chain, session depth from git, observe and enforce modes, and the half-life fit. 0.4.0 joined flatmeter and added the canon lock, the hook and the vector. 0.4.1 carries 0.3.0's depth axis, half-life and semantic validator into the audit.
+Driftbench 0.3.0 measured constraint decay in chat middleware: a validator chain, session depth from git, observe and enforce modes, and the half-life fit. 0.4.0 joined flatmeter and added the canon lock, the hook and the vector. 0.4.1 carries 0.3.0's depth axis, half-life and semantic validator into the audit.
 
 ## Python
 
@@ -204,7 +204,7 @@ print(vector.text())
 
 ## Design
 
-DriftBench follows Germinal Theory.
+Driftbench follows Germinal Theory.
 
 - **A gate is executable.** Prose rules decay as context accumulates. A hash comparison and a test exit code hold at every step.
 - **The canon carries its own seal.** The lock covers the configuration and the invariant commands, so the rules guarding the canon sit inside the canon.

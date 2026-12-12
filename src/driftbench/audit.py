@@ -1,4 +1,4 @@
-"""One audit: everything DriftBench reads about a package or a repository at the moment it lands.
+"""One audit: everything Driftbench reads about a package or a repository at the moment it lands.
 
 The result has two faces.
 
@@ -48,7 +48,7 @@ class AuditResult:
     signals_git: dict = field(default_factory=dict)
 
     def agent_text(self) -> str:
-        lines = [f"DriftBench findings for «{self.title}» (audit depth {self.depth})", ""]
+        lines = [f"Driftbench findings for «{self.title}» (audit depth {self.depth})", ""]
         if self.blocks:
             lines.append("Gate blocks:")
             lines += ["  " + b.text().replace("\n", "\n  ") for b in self.blocks]

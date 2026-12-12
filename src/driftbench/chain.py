@@ -1,6 +1,6 @@
 """The gate chain: canon, syntax and invariant gates in priority order, cheapest first.
 
-This module is the worker's face of DriftBench. It reads the lock, the configuration and the
+This module is the worker's face of Driftbench. It reads the lock, the configuration and the
 files. It imports nothing from flatmeter: lineage signals stay with the auditor.
 """
 

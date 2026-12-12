@@ -252,5 +252,5 @@ def test_repo_audits_count_depth_and_git_change(tmp_path: Path):
 def test_guide_prints_the_auditor_workflow(capsys):
     assert main(["guide"]) == 0
     out = capsys.readouterr().out
-    assert out.startswith("# DriftBench for an audit collaborator")
+    assert out.startswith("# Driftbench for an audit collaborator")
     assert "driftbench audit NEWEST.zip" in out

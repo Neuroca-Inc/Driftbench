@@ -1,8 +1,8 @@
 # Changelog
 
-## DriftBench 0.4.1 — 2026-12-11
+## Driftbench 0.4.1 — 2026-12-11
 
-The audit becomes the main path. The auditor runs DriftBench when a package or a repository lands, and the agent receives its block in the next prompt.
+The audit becomes the main path. The auditor runs Driftbench when a package or a repository lands, and the agent receives its block in the next prompt.
 
 - **`driftbench audit`.** Reads a package (zip or folder) or, with `--repo`, a repository. Splits the findings into a block for the agent and a block for the auditor. `--agent-only` prints the agent's block.
 - **Package gates.** Syntax and semantic gates read the package's own files; inherited folders (`parent/`, `ancestry/`, `sources/`, `standards/` and kin) stay aside.
@@ -15,20 +15,20 @@ The audit becomes the main path. The auditor runs DriftBench when a package or a
 - **`driftbench guide`.** Prints the guide for an audit collaborator agent: install, one log for a lineage, the audit flags, how to read both blocks, the decay curve, the Python handle.
 - **Agent and auditor faces.** r and its tail, holdout traces and the half-life stay in the auditor's block; a test holds them out of the agent's.
 
-## DriftBench 0.4.0 — 2026-12-07
+## Driftbench 0.4.0 — 2026-12-07
 
-DriftBench and flatmeter merge into one package. flatmeter 0.10.7 ships inside it unchanged, with its 125 tests and the `flatmeter` command.
+Driftbench and flatmeter merge into one package. flatmeter 0.10.7 ships inside it unchanged, with its 125 tests and the `flatmeter` command.
 
 - **Canon lock.** `driftbench lock` seals the SHA-256 of every canon file and of every section in canon markdown, by heading trail and line. The lock seals `driftbench.json` and the invariant commands with it. Its own SHA-256 is the pin.
-- **Gate chain.** Canon, syntax and invariant gates run cheapest first; a block skips the later gates. Blocks keep the DriftBench error shape (error, line, fix, confidence) with the gate and file added.
+- **Gate chain.** Canon, syntax and invariant gates run cheapest first; a block skips the later gates. Blocks keep the Driftbench error shape (error, line, fix, confidence) with the gate and file added.
 - **Canon gate.** Names a removed, rewritten or added markdown section by its heading trail, and a deleted, changed or added canon file. A lock that mismatches its pin blocks first.
-- **Syntax gate.** DriftBench's syntax validator, widened to every changed Python, JSON and TOML file, with lines.
+- **Syntax gate.** Driftbench's syntax validator, widened to every changed Python, JSON and TOML file, with lines.
 - **Invariant gate.** Runs each configured suite with a timeout and keeps its output tail; blocks a suite whose files sit outside the lock or whose command differs from its sealed form.
 - **Hook.** `driftbench hook install` puts the chain in front of every commit against the git index, pinned to the lock; an existing pre-commit hook runs first.
 - **Gate log and vector.** Each run lands in a SQLite log. `driftbench vector` reads direction from the log (blocks by gate, file and section, the sparkline, the passing streak, reseals) and magnitude from flatmeter (body shape, traced gain series, r and its tail, closing progress, the held deferred item).
 - **Two faces.** The gate chain imports nothing from flatmeter; a test holds it there. Lineage signals stay with the auditor.
 - **Carried from the 0.1.0 scaffold:** the priority-ordered validator chain, the error shape, the syntax validator, the correction log and the drift sparkline. Left behind: the Flask service, the Kubernetes manifests, the Roslyn daemon and the DistilBERT tangent check.
-- **Parent release.** DriftBench 0.3.0 (71 tests: validator chain, session depth from git, observe and enforce modes, the half-life fit) is the release before this one. 0.4.1 carries its depth axis, half-life and semantic validator forward.
+- **Parent release.** Driftbench 0.3.0 (71 tests: validator chain, session depth from git, observe and enforce modes, the half-life fit) is the release before this one. 0.4.1 carries its depth axis, half-life and semantic validator forward.
 
 # flatmeter history
 

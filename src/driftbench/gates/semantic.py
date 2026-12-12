@@ -1,6 +1,6 @@
 """Semantic gate: names in changed Python files resolve, and imports from the project exist.
 
-Ported from DriftBench 0.3.0's semantic validator. Two checks:
+Ported from Driftbench 0.3.0's semantic validator. Two checks:
 
 1. Undefined names: a name read in a module that nothing in the module binds, that is outside
    the builtins, and that no star import could supply.

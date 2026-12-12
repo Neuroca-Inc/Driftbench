@@ -1,6 +1,6 @@
 """What every gate shares: the context it reads and the blocks it returns.
 
-A block keeps the DriftBench error shape (error, line, fix, confidence) and adds the gate that
+A block keeps the Driftbench error shape (error, line, fix, confidence) and adds the gate that
 raised it and the file it names.
 """
 

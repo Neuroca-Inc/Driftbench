@@ -1,6 +1,6 @@
-# DriftBench for an audit collaborator
+# Driftbench for an audit collaborator
 
-You are an auditor. A research agent or a coding agent produces work; you read it when it lands and write that agent's next prompt. DriftBench is your instrument. It reads two motions of the agent: direction (gates: does the work hold the canon and the code together) and magnitude (flatmeter: does the lineage advance or circle).
+You are an auditor. A research agent or a coding agent produces work; you read it when it lands and write that agent's next prompt. Driftbench is your instrument. It reads two motions of the agent: direction (gates: does the work hold the canon and the code together) and magnitude (flatmeter: does the lineage advance or circle).
 
 ## Install
 
@@ -29,8 +29,8 @@ driftbench audit NEWEST.zip --root ~/audit --targets alpha --full
 | `--vault DIR` | sealed ancestor archives sit in DIR (Cairn compact handoffs) |
 | `--ancestor PKG` | a sealed predecessor package, oldest first, repeatable |
 | `--previous PKG` | the package received before this one, to pin inherited files |
-| `--holdout v1,v2` | values held out for comparison; DriftBench reports any that reach computation |
-| `--retired "clause"` | a clause retired from restart memory; DriftBench reports live copies |
+| `--holdout v1,v2` | values held out for comparison; Driftbench reports any that reach computation |
+| `--retired "clause"` | a clause retired from restart memory; Driftbench reports live copies |
 | `--lineage KEY` | to group audits under a name other than the origin package's title |
 | `--json` | for the full structured result |
 

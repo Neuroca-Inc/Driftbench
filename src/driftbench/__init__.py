@@ -1,4 +1,4 @@
-"""DriftBench: gates that hold an agent to the canon, and flatmeter, which reads how far the work moves.
+"""Driftbench: gates that hold an agent to the canon, and flatmeter, which reads how far the work moves.
 
 Two faces share one package.
 

@@ -1,6 +1,6 @@
 """Syntax gate: every changed Python, JSON and TOML file parses.
 
-This is DriftBench's original syntax validator, widened from one code string to the files a
+This is Driftbench's original syntax validator, widened from one code string to the files a
 change touches.
 """
 

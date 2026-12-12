@@ -1,6 +1,6 @@
 """The drift vector: direction from the gate log, magnitude from flatmeter's lineage reading.
 
-This module is the auditor's face of DriftBench. Direction says where the work pushed against
+This module is the auditor's face of Driftbench. Direction says where the work pushed against
 the canon: which gates blocked, on which files, how often. Magnitude says how far the work
 moved: traced gain per run, its ratio, closing progress and the deferred item the closes keep
 returning to. Both arrive as signals for the auditor to weigh; the next prompt to the worker
@@ -136,7 +136,7 @@ class Vector:
         return out
 
     def text(self) -> str:
-        lines = ["DriftBench vector", "", "Direction (gate log):"]
+        lines = ["Driftbench vector", "", "Direction (gate log):"]
         lines += [f"  - {s}" for s in self.direction.signals()]
         if self.decay is not None:
             lines.append(f"  - {self.decay.summary()}")

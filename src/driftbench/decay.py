@@ -1,6 +1,6 @@
 """Constraint decay over audits: compliance against depth, fitted to an exponential.
 
-Ported from DriftBench 0.3.0's analysis module, with audits as the unit. Depth is the audit's
+Ported from Driftbench 0.3.0's analysis module, with audits as the unit. Depth is the audit's
 position: a package's place in its lineage, or the ordinal of a repository audit. Git-derived
 axes sit beside it for repositories. The headline number is the constraint half-life: the
 depth at which compliance falls to half its opening value. Read r² before the half-life.
