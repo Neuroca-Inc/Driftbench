@@ -1,4 +1,4 @@
-# Driftbench
+![Driftbench Github Banner](/assets/driftbench-banner.png)
 
 Driftbench holds an agent to the canon and reads how far its work moves. It joins two instruments into one vector.
 
