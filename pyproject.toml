@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftbench"
+version = "0.4.1"
+description = "Gates that hold an agent to the canon, and flatmeter, which reads how far the work moves."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Neuroca, Inc." }]
+keywords = ["research", "provenance", "agents", "audit", "reproducibility", "constraint drift", "gates"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+driftbench = "driftbench.cli:main"
+flatmeter = "flatmeter.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Neuroca-Inc/driftbench"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flatmeter = ["py.typed", "vocabulary.json"]
+driftbench = ["py.typed", "AUDITOR_GUIDE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
